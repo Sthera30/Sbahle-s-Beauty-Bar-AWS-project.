@@ -87,6 +87,10 @@ resource "aws_ecs_service" "this" {
   desired_count   = 1
   force_delete    = true
 
+  availability_zone_rebalancing      = "DISABLED"
+  deployment_minimum_healthy_percent = 0
+  deployment_maximum_percent         = 100
+
   capacity_provider_strategy {
     capacity_provider = var.capacity_provider_name
     weight            = 1

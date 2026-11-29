@@ -13,7 +13,7 @@ function Hero() {
         <p>At Sbahle's Beauty Bar, we offer premium beauty services designed to help you look and feel your best. Whether you're looking for a flawless wig installation, stunning braids, professional makeup, or beautiful nail services, our skilled team is here to bring your vision to life with exceptional care and attention to detail.</p>
         <button onClick={() => {
           document.getElementById('book-appointment').scrollIntoView({ behavior: 'smooth', block: 'start' })
-        }}>BOOK AN APPOINTMENT</button>
+        }}>BOOK AN APPOINTMENT NOW</button>
       </div>
 
       <div className='hero-container-right'>

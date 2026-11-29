@@ -282,3 +282,5 @@ resource "aws_codepipeline" "this" {
 
 # Also, your task definition does not currently show an explicit CloudWatch logging configuration, 
 # so I would not draw CloudWatch Logs as the destination for application-container logs yet.
+
+# use gothub status to check the changes you made

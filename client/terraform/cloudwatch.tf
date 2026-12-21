@@ -20,7 +20,7 @@ resource "aws_cloudwatch_metric_alarm" "ecs_cpu_high" {
 
   dimensions = {
     ClusterName = module.ecs_cluster.cluster_name
-    ServiceName = module.ecs_service.service_name
+    ServiceName = module.ecs_service.ecs_service_name
   }
 
   alarm_description  = "ECS website CPU utilization is above 70%"

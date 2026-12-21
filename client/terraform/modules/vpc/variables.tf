@@ -21,7 +21,7 @@ variable "public_subnet_cidrs" {
     "10.0.2.0/24"
   ]
 
-# Here you should have exactly two public subnet cidrs
+  # Here you should have exactly two public subnet cidrs
 
   validation {
     condition     = length(var.public_subnet_cidrs) == 2

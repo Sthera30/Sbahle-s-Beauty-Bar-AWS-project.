@@ -5,7 +5,6 @@ import HomePage from './pages/HomePage.jsx'
 import AboutUsPage from './pages/AboutUsPage.jsx'
 import ServicesPages from './pages/ServicesPages.jsx'
 import GalleryPages from './pages/GalleryPages.jsx'
-import Loader from '../src/components/Loader.jsx'
 
 
 function App() {
@@ -29,8 +28,6 @@ function App() {
     return (
 
         <>
-
-            {loading && <Loader />}
 
             <Routes>
 

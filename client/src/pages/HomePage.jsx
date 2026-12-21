@@ -1,7 +1,7 @@
 import React from 'react'
-import Hero from '../components/Hero.jsx'
-import ServicesSection from '../components/ServicesSection.jsx'
-import Footer from '../components/Footer.jsx'
+import Hero from '../components/Hero.tsx'
+import ServicesSection from '../components/ServicesSection.tsx'
+import Footer from '../components/Footer.tsx'
 
 function HomePage() {
     return (

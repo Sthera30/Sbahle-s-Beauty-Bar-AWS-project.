@@ -1,6 +1,6 @@
 import React from 'react'
-import AboutUs from '../components/AboutUs.jsx'
-import Footer from '../components/Footer.jsx'
+import AboutUs from '../components/AboutUs'
+import Footer from '../components/Footer'
 
 function AboutUsPage() {
   return (

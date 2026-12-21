@@ -1,5 +1,5 @@
 import React from 'react'
-import Navbar from '../components/Navbar.jsx'
+import Navbar from '../components/Navbar.tsx'
 import { Toaster } from 'react-hot-toast'
 import { Outlet } from 'react-router-dom'
 import ScrollToTopButton from "../components/ScrollToTopButton";

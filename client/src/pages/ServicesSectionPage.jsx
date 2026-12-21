@@ -1,5 +1,5 @@
 import React from 'react'
-import ServicesSection from '../components/ServicesSection.jsx'
+import ServicesSection from '../components/ServicesSection'
 
 function ServicesSectionPage() {
     return (

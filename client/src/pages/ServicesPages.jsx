@@ -1,6 +1,6 @@
 import React from 'react'
-import Services from '../components/Services.jsx'
-import Footer from '../components/Footer.jsx'
+import Services from '../components/Services'
+import Footer from '../components/Footer'
 
 function ServicesPages() {
     return (

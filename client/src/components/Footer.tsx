@@ -1,7 +1,5 @@
-import React from 'react'
 import img1 from "../../public/SBB_logo_clean.svg"
-import { NavLink } from 'react-router-dom'
-import { FaWhatsapp, FaFacebook, FaTiktok, FaInstagram, FaPhone } from 'react-icons/fa'
+import { FaPhone } from 'react-icons/fa'
 import { CiLocationOn } from "react-icons/ci";
 import { TfiEmail } from "react-icons/tfi";
 import "../css/footer.css"
@@ -24,7 +22,7 @@ function Footer() {
                                 <img src={img1} alt="" />
                                 <div className="orbit-ring_">
                                     {[...Array(8)].map((_, i) => (
-                                        <span key={i} className="orbit-dot_" style={{ '--i': i }}></span>
+                                        <span key={i} className="orbit-dot_" style={{ '--i': i } as React.CSSProperties}></span>
                                     ))}
                                 </div>
                             </div>
@@ -41,7 +39,7 @@ function Footer() {
 
                         </div>
 
-                         <div className='footer-box'>
+                        <div className='footer-box'>
 
                             <h3>OPENING HOURS</h3>
                             <a>Mon-Fri <span>09:00 AM – 18:00 PM</span></a>

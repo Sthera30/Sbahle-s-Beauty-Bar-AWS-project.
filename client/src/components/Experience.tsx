@@ -1,16 +1,26 @@
-import React, { useEffect, useState, useRef } from 'react'
+import { useEffect, useState, useRef } from 'react'
 import '../css/experience.css'
+
+{/* Describes the structure of an object */ }
+
+interface Counts {
+    years: number
+    events: number
+    team: number
+}
 
 function Experience() {
 
-    const [counts, setCounts] = useState({
+    {/* The State must follow the Counts structure */ }
+    const [counts, setCounts] = useState<Counts>({
         years: 0,
         events: 0,
         team: 0
     })
 
-    const sectionRef = useRef(null)
-    const hasAnimated = useRef(false)
+    const sectionRef = useRef<HTMLDivElement | null>(null)
+
+    const hasAnimated = useRef<boolean>(false)
 
     useEffect(() => {
         const observer = new IntersectionObserver((entries) => {
@@ -42,6 +52,8 @@ function Experience() {
             if (start >= 115) clearInterval(interval)
         }, 20)
     }
+
+
 
     return (
         <div className='experience-container' ref={sectionRef}>

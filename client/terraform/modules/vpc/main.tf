@@ -37,11 +37,10 @@ resource "aws_subnet" "public" {
   }
 }
 
-
 # Here we are creating our Private SUbnet
 resource "aws_subnet" "private" {
   count = 2
-
+                      # Means from this VPC nicknamed this, find this Attribute ID
   vpc_id            = aws_vpc.this.id # Here we need to know which vpc our private subnet belongs to
   cidr_block        = var.private_subnet_cidrs[count.index] # Whatever AWS Resource we launch in our Private Subnet [e.g EC2 instance], it will have a Private IP Address that is within our Private Subnet's IP Address Range
   availability_zone = local.availability_zones[count.index] # Our private subnet will be under an availability zone e.g us-east-1a

@@ -72,6 +72,11 @@ resource "aws_security_group" "ecs_instance" {
 resource "aws_ecs_cluster" "this" {
   name = "${var.project}-cluster"
 
+  setting {
+    name  = "containerInsights"
+    value = "enabled"
+  }
+
   tags = {
     Name = "${var.project}-cluster"
   }
@@ -96,6 +101,7 @@ resource "aws_launch_template" "ecs" {
   EOF
   )
 
+  # means that this tag belongs to an EC2 instance
   tag_specifications {
     resource_type = "instance"
 
@@ -109,9 +115,9 @@ resource "aws_launch_template" "ecs" {
 
 resource "aws_autoscaling_group" "ecs" {
   name             = "${var.project}-ecs-asg"
-  min_size         = 0
-  max_size         = 1
-  desired_capacity = 1
+  min_size         = 1 #0
+  max_size         = 3 #1
+  desired_capacity = 1 #1
 
   vpc_zone_identifier = var.private_subnet_ids # when the ASG launches our EC2 istance, it should put it in the private subnet
 
@@ -120,7 +126,10 @@ resource "aws_autoscaling_group" "ecs" {
     version = "$Latest"
   }
 
-  protect_from_scale_in = false
+  # scale_out = adding an instance
+  # scale_in = removing an instance
+
+  protect_from_scale_in = false # when the CPU drops below the average, the ASG will check protect_from_scale_in and if it is false it will remove it.
 
   tag {
     key                 = "Name"
@@ -138,6 +147,21 @@ resource "aws_autoscaling_group" "ecs" {
     create_before_destroy = true
   }
 
+}
+
+# If the Site gets alot of traffic and the CPU goes above 70% trigger the auto-scaling-group
+
+resource "aws_autoscaling_policy" "cpu" {
+  name                   = "${var.project}-cpu-target"
+  autoscaling_group_name = aws_autoscaling_group.ecs.name
+  policy_type            = "TargetTrackingScaling"
+
+  target_tracking_configuration {
+    predefined_metric_specification {
+      predefined_metric_type = "ASGAverageCPUUtilization"
+    }
+    target_value = 70
+  }
 }
 
 # Here we are creating a capacity provider

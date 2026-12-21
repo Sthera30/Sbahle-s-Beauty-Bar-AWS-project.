@@ -3,7 +3,8 @@ import '../css/scroll.css'
 import { FaArrowUp } from "react-icons/fa";
 
 function ScrollToTopButton() {
-  const [visible, setVisible] = useState(false);
+
+  const [visible, setVisible] = useState<boolean>(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -11,6 +12,7 @@ function ScrollToTopButton() {
     };
 
     window.addEventListener("scroll", handleScroll);
+    
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 

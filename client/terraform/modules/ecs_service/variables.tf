@@ -37,3 +37,14 @@ variable "target_group_arn" {
   description = "ARN of the ALB target group"
   type        = string
 }
+
+variable "aws_region" {
+  description = "AWS region where resources will be deployed"
+  type        = string
+  default     = "us-east-1"
+}
+
+variable "log_group_name" {
+  description = "CloudWatch Log Group for ECS application logs"
+  type        = string
+}

@@ -1,0 +1,57 @@
+ Typescript help you catch certain mistakes before running your application 
+    
+    First install these dependencies
+    ================================
+    * npm install -D typescript @types/react @types/react-dom
+    * Install typscript [npm install -D typescript @types/react @types/react-dom]
+
+    Create a TypeScript Configuration file
+    =======================================
+    * tsconfig.json
+    * Paste this [
+
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "useDefineForClassFields": true,
+    "lib": ["ES2020", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "jsx": "react-jsx", 
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "allowJs": true
+  },
+  "include": ["src"]
+}
+    ]
+    
+    Create a file inside src called: vite-env.d.ts
+    ===============================================
+    * Add /// <reference types="vite/client" /> This supports the importing of images
+
+    Check TypeScript installation
+    =============================
+    * run npx tsc --noEmit [root of your app]
+
+    Explaination
+    ============
+    * "allowJs": true => Allows your .js and jsx file to coexist with your new TypeScript files
+    * "strict": true => Enables TypeScript's Strict Type Checking
+    * This means we can convert our application without rewrittng everything
+
+    Check whether your TypeScript Compiler will run without showing errors
+    =======================================================================
+    * npx tsc --noEmit [since your tsconfig.json file is inside your client folder, navigate to the client folder]
+
+    Explaination
+    =============
+    * interface => describes the structure of an object
+    * nameProps e.g ServiceProps => describes the properties the component expects

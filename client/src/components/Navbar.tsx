@@ -1,29 +1,21 @@
 import React, { useEffect, useState } from 'react'
 import '../css/navbar.css'
 import { FaBars } from 'react-icons/fa'
-import { NavLink, useNavigate, useLocation } from 'react-router-dom'
+import { NavLink, useLocation } from 'react-router-dom'
 import img1 from "../../public/SBB_logo_clean.svg"
-import { FaTrashAlt } from "react-icons/fa";
-import toast from 'react-hot-toast';
-
 
 function Navbar() {
 
-    const [isClicked, setIsClicked] = useState(false)
-    const [isGearClicked, setIsGearClicked] = useState(false)
-    const [isVisible, setIsVisible] = useState(false);
-    const [scrolled, setScrolled] = useState(false);
+    const [isClicked, setIsClicked] = useState<boolean>(false)
+    const [isGearClicked, setIsGearClicked] = useState<boolean>(false)
+    const [scrolled, setScrolled] = useState<boolean>(false);
 
-    const [hideNavbar, setHideNavbar] = useState(false);
-    const [lastScrollY, setLastScrollY] = useState(0);
 
     const closeMenu = () => {
         setIsClicked(false)
     }
 
-
     const location = useLocation();
-    const navigate = useNavigate()
 
     const isGalleryPage = location.pathname.startsWith('/our-gallery');
     const showLogo = isGalleryPage || scrolled;
@@ -38,7 +30,6 @@ function Navbar() {
     useEffect(() => {
 
         window.scrollTo(0, 0)
-
 
     }, [])
 
@@ -79,28 +70,11 @@ function Navbar() {
         }
 
         window.addEventListener('scroll', handleScroll)
+
         return () => window.removeEventListener('scroll', handleScroll)
 
     }, [isGearClicked])
 
-
-
-    useEffect(() => {
-        const handleScroll = () => {
-            const currentScrollY = window.scrollY;
-
-            if (currentScrollY > lastScrollY && currentScrollY > 80 && !isClicked) {
-                setHideNavbar(true);
-            } else {
-                setHideNavbar(false);
-            }
-
-            setLastScrollY(currentScrollY);
-        };
-
-        window.addEventListener("scroll", handleScroll);
-        return () => window.removeEventListener("scroll", handleScroll);
-    }, [lastScrollY, isClicked]);
 
 
     useEffect(() => {
@@ -118,11 +92,6 @@ function Navbar() {
             window.removeEventListener('scroll', handleScroll);
         };
     }, [isGearClicked]);
-
-    const toggleGearClick = () => {
-        setIsGearClicked(!isGearClicked);
-    };
-
 
     return (
         <div className={`header ${isSolidNavbar ? 'header-scrolled' : 'header-top'} ${isClicked ? 'menu-open' : ''}`}>
@@ -149,7 +118,7 @@ function Navbar() {
                             <img src={img1} alt="" />
                             <div className="orbit-ring">
                                 {[...Array(8)].map((_, i) => (
-                                    <span key={i} className="orbit-dot" style={{ '--i': i }}></span>
+                                    <span key={i} className="orbit-dot" style={{ '--i': i } as React.CSSProperties}></span>
                                 ))}
                             </div>
                         </div>
@@ -157,10 +126,6 @@ function Navbar() {
 
                     <NavLink to={"/our-gallery/"} onClick={closeMenu}>GALLERY</NavLink>
                     <NavLink className={"btnBookAppoint"} to={"/#book-appointment"} onClick={closeMenu}>Book An Appointment</NavLink>
-
-                    {/*
-                   
-                   */}
 
                 </div>
 

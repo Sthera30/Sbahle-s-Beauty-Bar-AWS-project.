@@ -1,6 +1,3 @@
-import React from 'react'
-import img from '../../public/img6.jpg'
-import { motion } from 'framer-motion'
 import '../css/ourjourneyBurner.css'
 
 function OurJourneyBurner() {

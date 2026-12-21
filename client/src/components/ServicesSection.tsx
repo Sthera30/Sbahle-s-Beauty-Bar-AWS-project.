@@ -1,45 +1,26 @@
-import React from 'react'
-import { motion } from 'framer-motion'
 import '../css/productSection.css'
-import Experience from './Experience.jsx'
+import Experience from './Experience.js'
 import img1 from '../../public/pic2.png'
 import img2 from '../../public/pic3.png'
 import img3 from '../../public/pic7.png'
 import { FaStar } from 'react-icons/fa'
-import Appointment from './Appointment.jsx'
-import { NavLink } from 'react-router-dom'
-
+import Appointment from './Appointment.js'
 
 function ServicesSection() {
 
-    const services = [
-        { title: 'Daily Meals', desc: 'Delicious, home-style daily meals prepared fresh to give individuals, teams, and organisations convenient, satisfying food every day.' },
-        { title: 'Event Catering', desc: 'Tailored menus designed to suit your occasion, taste, and budget, creating a memorable food experience for every event.' },
-        { title: 'Luxury Presentation', desc: 'Clean, professional food setups that add warmth, style, and a welcoming touch to your event or service space.' },
-        { title: 'Reliable Service', desc: 'A friendly and professional team committed to delivering quality food and dependable service with care.' },
-    ]
-
-    const containerVariants = {
-        hidden: {},
-        visible: {
-            transition: {
-                staggerChildren: 0.3,
-            }
-        }
+    const scrollToBooking = () => {
+        document.getElementById('book-appointment')?.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+        })
     }
-
-    const itemVariants = {
-        hidden: { opacity: 0, y: 40 },
-        visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: 'easeOut' } }
-    }
-
 
     return (
         <>
 
             <div className='product-section-container' id='our-services'>
 
-                <motion.h2 initial={{ opacity: 0, x: -100 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: .8, delay: .8 }}><h1>OUR BEAUTY <span>SERVICES</span></h1></motion.h2>
+                <h2><h1>OUR BEAUTY <span>SERVICES</span></h1></h2>
 
             </div>
 
@@ -79,10 +60,9 @@ function ServicesSection() {
 
             <div className='view-container-button'>
 
-                <NavLink to={"https://tranquil-dragon-1aaf65.netlify.app/our-gallery"}><button>VIEW GALLERY</button></NavLink>
+                <a href="https://tranquil-dragon-1aaf65.netlify.app/our-gallery"><button>VIEW GALLERY</button></a>
 
             </div>
-
 
             <div className='burner-salon'>
 
@@ -90,9 +70,7 @@ function ServicesSection() {
 
                     <h2>Experience Beauty Like Never Before</h2>
                     <p>Enjoy premium beauty services in a relaxing environment where every detail is designed to leave you feeling confident, refreshed, and beautiful.</p>
-                    <button onClick={() => {
-                        document.getElementById('book-appointment').scrollIntoView({ behavior: 'smooth', block: 'start' })
-                    }}>BOOK US NOW</button>
+                    <button onClick={scrollToBooking}>BOOK US NOW</button>
 
                 </div>
 
@@ -105,7 +83,7 @@ function ServicesSection() {
                     <h2>W H Y &nbsp;&nbsp;C H O O S E&nbsp;&nbsp;<span className='choo'>U S</span></h2>
                     <h3>Experience Beauty with Confidence</h3>
                     <p>At Sbahle's Beauty Bar, we combine creativity, professionalism, and attention to detail to deliver beauty services you'll love. Using premium products and the latest techniques, we ensure every client leaves feeling confident, refreshed, and beautifully transformed.</p>
-                    <NavLink to={"https://tranquil-dragon-1aaf65.netlify.app/about-us"}><button style={{fontSize: '.8rem'}}>L E A R N&nbsp;&nbsp; M O R E</button></NavLink>
+                    <a href="https://tranquil-dragon-1aaf65.netlify.app/about-us"><button style={{ fontSize: '.8rem' }}>L E A R N&nbsp;&nbsp; M O R E</button></a>
 
                 </div>
             </div>
@@ -167,7 +145,6 @@ function ServicesSection() {
             </div>
 
             <Appointment />
-
 
         </>
     )

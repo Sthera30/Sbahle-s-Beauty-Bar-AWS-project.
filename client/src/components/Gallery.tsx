@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react'
+import { useEffect } from 'react'
 import img from '../../public/ChatGPT Image Jul 14, 2026, 06_45_40 PM.png'
 import img1 from '../../public/ChatGPT Image Jan 1, 2023, 01_55_54 PM.png'
 import img2 from '../../public/pic4.png'

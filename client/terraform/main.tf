@@ -37,6 +37,8 @@ module "ecs_service" {
 
   cluster_arn             = module.ecs_cluster.cluster_arn
   capacity_provider_name  = module.ecs_cluster.capacity_provider_name
+  log_group_name =  aws_cloudwatch_log_group_website.name
+  depends_on = [modulr.ecs_cluster]
 }
 
 # Here we are telling terraform to look for the modules folder in its folder 

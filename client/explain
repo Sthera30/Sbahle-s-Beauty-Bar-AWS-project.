@@ -1,0 +1,120 @@
+
+# Tell me about yourself
+I'M someone who enjoys taking on new challenges and figuring things out when i dont know the answer. I have experience building websites for clients, i have gathered client requirements turned those requirements into a simple working website, and i've ensured that the final product actually solves their problem.
+
+I have recently completed a paid cloud & devops training course called AWS Graduate Skills Programme. The reason i became interested in D`evops is because as someone who has experience building websites for clients, i have always been curious wanting to know what would happen if a website suddenly gets alot of traffic, will it be able to perform the way it was performing or will it break, and how do developers ensure that the application remains available. That curiousity has made me learn more about cloud computing, infrastructure and deployment process.
+
+ This experience has taught me to become more confident and adaptable. I'm looking for an opportunity where i can bring that experience, expand my technical skills and learn from other developers aswell.
+
+# What did you learn during the AWS Graduate Cloud Skills Accelerator?
+During the AWS Graduate Cloud Skills Accelerator, I was introduced to different cloud and DevOps concepts.
+
+We started with Docker, where I learned what a Dockerfile is, why we use it, and how to build Docker images.
+
+We also covered AWS networking and infrastructure concepts, such as Virtual Private Clouds, also known as VPCs, and why they are important. I also learned about security groups and how they control the traffic allowed into and out of AWS resources.
+
+
+# Which AWS services have you worked with?
+I have worked with several AWS services such as a VPC which is a private network that creates the environment where our AWS resources communicate with one another. I have also worked with ECS which runs our container, it is also the one that pulls our docker image from the ECR repo and start the container on the EC2 instance, i have also worked with EC2 instance which provides computing capacity needed for running our task. I also used Terraform to provision and manage AWS Infrastructure.
+
+
+# Have you worked on any practical DevOps projects?
+
+
+
+
+# Can you give me an example of a challenge you faced while developing a website?
+
+One of the examples that just came to my mind is a website I built for my client, which is Siya Meals website. So my client has a catering business. So like she was receiving a lot of inquiries on WhatsApp, which was difficult for her to manage. And also like she didn't want to depend entirely on TikTok for posting her services. So she needed a website where she could like showcase her services online. So the challenge I was facing was understanding the business problem and translating it into practical website features. So I then developed a website where i showcase her services online. I also added a request form whereby her clients can learn more about her business and submit inquiries online.
+
+# Tell me about a time you encountered a problem you didn't know how to solve.
+One of the examples that came into my mind is the Kwano Sports Club website i developed for one of my clients. Initially i didn't understand the purpose of the website, i didn't had a clearer vision of what the client wanted to achieve.
+
+I then had a discussion with the client, he told that the initiative is to give children in the community an opportunity to participate in sports including children who didnt had many activities or opportunities to engate in sports
+
+After we had this discussion i then understood that the purpose of the website was not only showcasing sports club, It was also communicating the initiative's vision and helping people understand its purpose, including fundraising ideas
+
+After understanding this, i then had a clearer direction when developing the website and deciding how to present the information.
+
+This experience has taught me to understand the importance of communicating with a client, asking them questions, understanding their problems before diving into development.
+
+# How do you approach learning a new technology?
+
+When learning a new technology, i try to understand why it is being used and what problem it solves. I then read the official documentation and watch tutorials. I also prefer practical learning, applying that i have learnt by building small projects. If i get an error, i will try to understand why i got that error and also research a solution to that error. I will try to understand the solution instead of copying it. I believe the best way of learning a new technology is through a combination of research, practice and learning. 
+
+# What are your greatest strengths?
+
+My greatest strengths is my willingness to learn and to adapt to new challenges. 
+Im someone who doesnt give up easily when i encounter something, i would research the problem, break it down into smaller parts until i find the solution
+i enjoy learning new technologies and improving my skills, im always open to feedback and learn from more experienced developers
+
+
+# What is one weakness you are currently working on?
+One weakness that I'm currently working on is communication, especially explaining technical concepts verbally. Sometimes I do understand what needs to be done, but the problem is explaining it clearly, especially when put on the spot. I am working on learning, I am practicing on how to explain technical concepts into simple terms and preparing for situations where I would need to communicate my ideas. I believe communication is a skill every developer needs, especially when working with other people. So it's something that I'm currently working on
+
+
+# What are your salary expectations?
+I'd like to understand the full responsibilities of the role and the company's salary range 
+before giving a specific figure. i'm confident that if we are a good fit for each we can agree on a fair salary that matches the responsibility of the position my experience and the compay's structure.
+
+# Why should we consider hiring you?
+I believe you should consider hiring me bacause of my strong foundation in Software Development, practical experience building websites for clients and a strong willingness to grow.
+Throughout my freelance development, i have gained experience gathering client requirements, turned those requirements into a working applications that solves real problems.
+I'm someone who enjoys taking on new challenges, when i encounter something, i'd research the problem, break that problem down into smaller parts until i find a solution.
+Although there's still alot to learn, i'm willing to take on guidance from more experienced developers, work with the team, and contribute wherever i can
+I believe i can bring positive attitude, commitment, and a willingness to grow with the department
+
+# Why did you choose Information Technology as a career?
+I chose information technology software deveopment. There's different kinds of information technology, there's support services, communication and networks and software development. When i was in high school, i've always been curious as to how a website is built, what tools the developers used to build a website. I then researched which course that can teach me all this. I then i found out that information technology software developement is one of the courses that involves coding. 90% of the modules i did, they all involved coding. That course helped me develop my coding skills and understand how applications are built. I then used what i've learnt and built my own websites.
+
+# Where do you see yourself in the next five years?
+In the next five years, i see myself as having grown into more experienced and confident Software Developer.
+I want to improve my technical skills, gain more experience working on real world projects and become comfortable working with different technologies. I want to learn more from experienced developers, take on more responsibilities, and eventually work independently on projects and contribute more to the team. Most importantly i want to continue growing in the IT Industry and become someone who can develop reliable solutions that solve real world problems.
+
+# How do you gather requirements from a client?
+When working with a client, i always tell them to send me a pdf or a word document containing all the information they would like me to include on the site. If they also want to me include images, then i would ask them to send me a zip file via my email. I also ask them if they have any website that i can use as an inspiration so that i can understand their style. I always update my clients when developing the website, so that if there is anything they do not like, i can just remove it immediately. I don't want to build the entire website then it turns out that most of the things that are there they do not like them.
+
+# What is JWT?
+JWT which stands for JSON Web Token. It is commonly used for authentication in web applications. So when a user successfully logs in, the backend would generate a token and then send that token to the front end. And then the front end will include that token when making requests to protected routes. And then the backend will verify the token and then it will check if the user is authenticated before allowing access. So the main reason why we use JWT is to manage authentication and restrict access to protected routes
+
+# Can you adapt quickly to a new environment
+Yes i believe i can adapt quickly to a new environment.
+Throughout my freelance development experience, i have worked with different clients, each with different requirements and expectations. I have learnt to adapt to their needs, communicate with them and approach each project differently according to what the client needs. I'm open to learning new technologies and working with different people.
+
+
+# Tell me about your experience as fullstack or freelance developer
+I have been getting experience working as a freelance developer where i have worked with different projects for clients.
+Most of my work involves understanding what the client needs, planning how a website should work and developing it using React js, Node js, MySQL and Wordpress. 
+One of the Websites i developed is called Siya Meals Website. My client has a catering business. She was receiving alot of enquiries on whatsapp which were difficult for her to maintain. She also didnt want to depend entirely on tiktok for posting her services. Sometimes your account on tiktok maybe banned or restricted, so she needed a website where she could showcase her services online. I developed her website, i showed case her services online and i've also included a quotation form where her customers can request for quotations and learn more about her business.
+
+I also developed a website called kwano sports club. The client wanted fundraising and donations to build tennis courts in their community to give children in the community an opportunity to participate in sports including children who didn't had many activities or opportunities to engage in sports. The purpose of this website was to showcase the club, communicate its vision and help people in the community understand the opportunities it provides for children in the community.
+
+Um, another website I developed which is I am super proud of. It is a website called Clear Vision Clinic website. So the idea came from my own experience as someone who wears spectacles. So like when my spectacles are about to expire, I would get like an SMS or a phone call from my optometrist telling me that I should come and book an appointment. So when I was there doing my eye test, I was thinking like how about patients can just book an appointment while sitting at home? So I then, when I came from my appointment, I then wrote down the problem. I also wrote down the solution to that problem and then I developed the website. So on that website we had three users. So we had the admin, we had the doctor, and then we had the patient. So the admin is the one who is responsible for managing appointments so they can accept appointments or reject them. They are also responsible for managing doctors. They can also add or remove doctors. And then we have like patients. So patients, they can, they are the one who are responsible for booking an appointment. So when a patient wants to book an appointment, they can like first, they can choose the doctor of their choice. So they can first read the biography of the doctor and then book an appointment with that doctor. So but before they book an appointment with the doctor, they would have to log in on the website. And then once they log in, then they can book an appointment. Then once they book an appointment, an admin can either accept or reject that appointment. So if they accept the appointment, they will get, the user will get an email telling them that their appointment has been approved. Or if they are being rejected, they will also like get an email telling them that their appointment has been rejected. They can also cancel an appointment if they want. So the user also have like their own dashboard whereby they can see all their appointments, their previous appointments and their current appointments. So and then I also like used, so the technologies that I used when I was building that website, it was Node.js for the backend and then for the frontend I used React.js. And then for the database I used MySQL. And then I also used JWT, which is a JSON Web Token for authentication and for restricting access to protected routes. Because you don't want like another user to have, for example, you don't want your patient to have access to admin dashboard. So that's why I included JWT is for restricting access to protected routes.
+
+Through these projects, i have gained experience working with different requirements, developing both frontend and backend functionality, solving problems, and making changes based on the client feedback.
+
+
+# What is your greatest achievement
+One of my greatest achievement is a website i developed called Clear Vision Clinic.
+The idea came from my own experience, as someone who wears spectacles when my spectacles where about to expire, i would get an sms or a call from my optometrist to come and book an appointment. When i was doing my eye test, i was thinking how about a patient can just book an appointment anywhere. I then wrote down the problem and the solution to that problem and then developed the entire website. The website had three users which were the admin, doctor, and the patient. The admin was responsible for managing appointments e.g they can accept or reject an appointment, they can also manage doctors, add and remove them. The patient can choose the doctor they would like to book an appointment with. But they will need to login and then book an appointment. When an admin approves their appointment they will get an email telling them that their appointment is approved, or if their appointment is rejected they will also get an email telling them that their appointment is rejected. The user can also cancel an appointment if they want. They can also see their previous or current appointments. I have also used JWT for authentication and restricting access to protected routes. For example, You don't want the patient user to try and access the admin dashboard, you only want them to access what they have been assigned to. What makes this achievement important to me is because of the fact, i have wrote everything down, including the problem and the solution, then built the entire full stack application.
+
+
+
+
+
+
+
+
+# Do you prefer solving problems independently or asking for help?
+# What do you do when you've tried several solutions and nothing works?
+# Walk me through your CV.
+# 
+# 
+# 
+# 
+# 
+# 
+# How do you handle pressure or tight deadlines?
+# How do you respond when you receive criticism?
+# 
+# Are you comfortable working independently and in a team?

@@ -14,4 +14,14 @@ IAM USER [AWS]
 * It can have access keys 
 * it can have permissions that say what its allowed to do e.g managing an s3 bucket
 
+When making changes on your code, here are the github commands to follow
+=========================================================================
+* git status [Check your changes]
+* git add client/ [stage your changes]
+* git commit -m "Describe your changes here"
+* git push origin main [push your changes to github]
 
+CloudWatch
+===========
+* Used to monitor AWS resources and application
+* Helps you investigate why an AWS Resource is not working

@@ -1,16 +1,39 @@
-import React, { useState, useEffect, useRef } from 'react'
+import { useState, useEffect, useRef } from 'react'
+import type { FormEvent } from 'react'
 import { useLocation } from 'react-router-dom'
 import { FaClock } from 'react-icons/fa'
 import emailjs from '@emailjs/browser'
 import '../css/appointment.css'
 
+
+type BookingStatus = 'sending' | 'success' | 'error' | null
+
+// Define the available booking times
+type TimeSlot =
+    | '9:00 AM'
+    | '10:00 AM'
+    | '12:00 PM'
+    | '13:30 PM'
+    | '15:00 PM'
+    | '16:30 PM'
+    | '18:00 PM'
+
 function Appointment() {
 
-    const [selectedTime, setSelectedTime] = useState("9:00 AM");
-    const [status, setStatus] = useState(null);
-    const timeSlots = ["9:00 AM", "10:00 AM", "12:00 PM", "13:30 PM", "15:00 PM", "16:30 PM", "18:00 PM"];
+    const [selectedTime, setSelectedTime] = useState<TimeSlot>("9:00 AM");
+    const [status, setStatus] = useState<BookingStatus>(null);
+    // Available booking times
+    const timeSlots: TimeSlot[] = [
+        '9:00 AM',
+        '10:00 AM',
+        '12:00 PM',
+        '13:30 PM',
+        '15:00 PM',
+        '16:30 PM',
+        '18:00 PM'
+    ]
 
-    const formRef = useRef();
+    const formRef = useRef<HTMLFormElement | null>(null)
     const location = useLocation();
 
     useEffect(() => {
@@ -22,19 +45,25 @@ function Appointment() {
         }
     }, [location]);
 
-    const handleSubmit = (e) => {
+    const handleSubmit = (e: FormEvent<HTMLFormElement>) => {
+
         e.preventDefault();
-        setStatus('sending');
+
+        const form = formRef.current
+
+        if (!form) return
+
+        setStatus('sending')
 
         emailjs.sendForm(
             'service_kqqamgo',
             'template_sovkk6b',
-            formRef.current,
+            form,
             '48BabIialA25snq-X'
         )
             .then(() => {
                 setStatus('success');
-                formRef.current.reset();
+                form.reset();
                 setSelectedTime("9:00 AM");
             })
             .catch((err) => {
@@ -51,7 +80,7 @@ function Appointment() {
                 <div className='appointment-inner'>
 
                     <h2>BOOK YOUR VISIT</h2>
-                    <h3 style={{fontSize: '1.3rem'}}>Schedule Your<span>&nbsp;Beauty</span>&nbsp;Appointment</h3>
+                    <h3 style={{ fontSize: '1.3rem' }}>Schedule Your<span>&nbsp;Beauty</span>&nbsp;Appointment</h3>
                     <p>Reserve a chair with us. Tell us what you'd like done, pick a time that suits your day, and we'll have everything ready when you walk in.</p>
 
                 </div>
